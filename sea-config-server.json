@@ -1,0 +1,11 @@
+{
+  "main": "server.js",
+  "output": "server.blob",
+  "disableExperimentalSEAWarning": true,
+  "assets": {
+    "favicon.ico": "./public/favicon.ico",
+    "index.html": "./public/index.html",
+    "index.js": "./public/assets/index-asd.js",
+    "index.css": "./public/assets/index-qwe.css"
+  }
+}

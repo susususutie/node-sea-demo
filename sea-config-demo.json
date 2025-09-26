@@ -1,0 +1,5 @@
+{
+  "main": "demo.js",
+  "output": "demo.blob",
+  "disableExperimentalSEAWarning": true
+}
